@@ -1,0 +1,12 @@
+# Build output (the spec says to leave build/ out of the submission)
+build/
+build-*/
+
+# Editor / OS clutter
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Runtime files from trying the demos
+*.audit
+my_memories.txt
