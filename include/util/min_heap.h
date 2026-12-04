@@ -101,8 +101,8 @@ private:
 
 template <typename T, typename Less = std::less<T>>
 std::vector<T> top_k(const std::vector<T>& items, std::size_t k, Less less = Less()) {
-    if (k == 0 || k > items.size()) {
-        throw std::invalid_argument("top_k: k must be in the range [1, items.size()]");
+    if (k == 0 || items.empty()) {
+        return {};
     }
 
     MinHeap<T, Less> heap(less);
